@@ -8,6 +8,8 @@ here is refused before it is pushed.
 
 ### Changed
 
+- Built with Go 1.27.5 and `golang.org/x/net` v0.64.0, which fix GO-2026-7037,
+  GO-2026-7038, GO-2026-7039, GO-2026-7049, GO-2026-7051, and GO-2026-7052.
 - **`deploy/prod` is now `deploy/examples/kubernetes`.** It is a generic
   installation to adapt: the hostname, namespace, issuer and database
   ports are placeholders marked "Fill in", it expects the Secrets
